@@ -4,7 +4,7 @@ import { cx } from "@cloakui/styles";
 import { Link } from "./Link";
 /** Accessible caption, optional link and custom container shared by image adapters. */
 export function ImageFrame({ children: image, linkComponent: ImageLink = Link, href, target, caption, cntrElement, cntrRef, cntrClassName, cntrStyle, captionClassName, onClick, }) {
-    const Wrapper = caption ? "figure" : "div"; // important for accessiblity reasons to wrap image with <figure> when it has an accompanying caption
+    const Wrapper = caption ? "figure" : "div";
     const elementOnClick = React.isValidElement(cntrElement)
         ? cntrElement.props.onClick
         : undefined;

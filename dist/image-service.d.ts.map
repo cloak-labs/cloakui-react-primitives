@@ -1,0 +1,1 @@
+{"version":3,"file":"image-service.d.ts","sourceRoot":"","sources":["../src/image-service.ts"],"names":[],"mappings":"AAGA,sHAAsH;AACtH,wBAAgB,kBAAkB,CAAC,OAAO,EAAE;IAC1C,WAAW,EAAE,CAAC,GAAG,EAAE,GAAG,KAAK,OAAO,CAAC;IACnC,QAAQ,CAAC,EAAE,MAAM,CAAC;IAClB,GAAG,CAAC,EAAE,MAAM,CAAC;CACd,aA0BwB,OAAO,KAAG,OAAO,CAAC,QAAQ,CAAC,CAqCnD"}

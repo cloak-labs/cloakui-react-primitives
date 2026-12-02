@@ -1,0 +1,1 @@
+{"version":3,"file":"DeferredImage.d.ts","sourceRoot":"","sources":["../../src/components/DeferredImage.tsx"],"names":[],"mappings":"AACA,OAAO,KAAoD,MAAM,OAAO,CAAC;AAGzE,KAAK,KAAK,GAAG;IACX,KAAK,CAAC,EAAE,OAAO,CAAC;IAChB,gBAAgB,EAAE,MAAM,KAAK,CAAC,wBAAwB,CAAC,KAAK,CAAC,CAAC;IAC9D,QAAQ,EAAE,KAAK,CAAC,SAAS,CAAC;CAC3B,CAAC;AAEF,qGAAqG;AACrG,eAAO,MAAM,aAAa,gFA2BzB,CAAC"}

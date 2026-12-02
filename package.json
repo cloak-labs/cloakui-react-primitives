@@ -14,12 +14,21 @@
       "require": "./dist/components/*.js",
       "import": "./dist/components/*.js",
       "types": "./dist/components/*.d.ts"
+    },
+    "./tanstack-start": {
+      "types": "./dist/tanstack-start.d.ts",
+      "import": "./dist/tanstack-start.js"
+    },
+    "./image-service": {
+      "types": "./dist/image-service.d.ts",
+      "import": "./dist/image-service.js"
     }
   },
   "scripts": {
     "dev": "tsc -p tsconfig.json -w --preserveWatchOutput",
     "build": "npm run build-ts",
     "build-ts": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test test/*.test.mjs",
     "clean": "rm -rf .turbo && rm -rf dist",
     "clean:modules": "rm -rf node_modules",
     "zzz-postpublish": "git push && git push --tags",
@@ -46,25 +55,39 @@
   "homepage": "https://github.com/cloak-labs/cloakui-react-primitives#readme",
   "dependencies": {
     "@base-ui/react": "^1.9.0",
+    "@cloakui/types": "^0.1.4",
     "@cloakui/utils": "^0.1.4",
     "@kaelan/deep-merge-ts": "^0.0.1",
+    "lru-cache": "^11.2.0",
     "react-syntax-highlighter": "^15.5.0"
   },
   "devDependencies": {
     "@cloakui/styles": "workspace:*",
-    "@cloakui/types": "^0.1.4",
+    "@tanstack/react-router": "1.170.46",
     "@types/node": "^18.19.130",
     "@types/react": "^19.2.17",
     "@types/react-dom": "^19.2.3",
     "oxfmt": "0.71.0",
+    "react-dom": "^19.2.7",
+    "sharp": "^0.35.4",
     "ts-essentials": "^9.4.1",
     "typescript": "7.0.2"
   },
   "peerDependencies": {
-    "@cloakui/styles": ">= 0.3.x",
-    "react": ">= 18.2.x || >= 19.0.0"
+    "@cloakui/styles": ">=0.3.6",
+    "@tanstack/react-router": "^1.170.46",
+    "react": ">= 18.2.x || >= 19.0.0",
+    "sharp": "^0.35.4"
   },
   "publishConfig": {
     "access": "public"
+  },
+  "peerDependenciesMeta": {
+    "@tanstack/react-router": {
+      "optional": true
+    },
+    "sharp": {
+      "optional": true
+    }
   }
 }

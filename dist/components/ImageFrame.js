@@ -1,7 +1,7 @@
 import { Fragment as _Fragment, jsx as _jsx, jsxs as _jsxs } from "react/jsx-runtime";
 import React from "react";
 import { cx } from "@cloakui/styles";
-import { Link } from "./Link";
+import { Link } from "./Link.js";
 /** Accessible caption, optional link and custom container shared by image adapters. */
 export function ImageFrame({ children: image, linkComponent: ImageLink = Link, href, target, caption, cntrElement, cntrRef, cntrClassName, cntrStyle, captionClassName, onClick, }) {
     const Wrapper = caption ? "figure" : "div";

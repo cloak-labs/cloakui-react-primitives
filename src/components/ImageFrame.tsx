@@ -1,7 +1,7 @@
 import React from "react";
 import { cx } from "@cloakui/styles";
 import type { TImageProps } from "@cloakui/types";
-import { Link, type LinkProps } from "./Link";
+import { Link, type LinkProps } from "./Link.js";
 
 export type ImageCntrRef = React.Ref<HTMLDivElement> | React.Ref<HTMLElement>;
 

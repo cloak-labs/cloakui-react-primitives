@@ -1,6 +1,6 @@
 import React from "react";
 import type { TImageProps } from "@cloakui/types";
-import { type LinkProps } from "./Link";
+import { type LinkProps } from "./Link.js";
 export type ImageCntrRef = React.Ref<HTMLDivElement> | React.Ref<HTMLElement>;
 export type ImageFrameProps = Pick<TImageProps<React.CSSProperties>, "href" | "target" | "caption" | "captionClassName" | "cntrClassName" | "cntrStyle"> & {
     cntrElement?: React.ElementType<React.HTMLAttributes<HTMLElement>> | React.ReactElement<React.HTMLAttributes<HTMLElement>>;

@@ -1,2 +1,1 @@
-// Types:
-export * from "./types";
+export {};

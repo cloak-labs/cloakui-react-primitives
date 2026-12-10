@@ -1,6 +1,6 @@
 {
   "name": "@cloakui/react-primitives",
-  "version": "0.3.3",
+  "version": "0.4.0",
   "description": "A collection of React primitive components used throughout CloakUI.",
   "main": "dist/index",
   "types": "dist/index.d.ts",
@@ -55,11 +55,12 @@
   "homepage": "https://github.com/cloak-labs/cloakui-react-primitives#readme",
   "dependencies": {
     "@base-ui/react": "^1.9.0",
-    "@cloakui/types": "^0.1.4",
-    "@cloakui/utils": "^0.1.4",
+    "@cloakui/types": "^0.1.5",
+    "@cloakui/utils": "^0.1.5",
     "@kaelan/deep-merge-ts": "^0.0.1",
     "lru-cache": "^11.2.0",
-    "react-syntax-highlighter": "^15.5.0"
+    "react-syntax-highlighter": "^15.5.0",
+    "ts-essentials": "^9.4.1"
   },
   "devDependencies": {
     "@cloakui/styles": "workspace:*",
@@ -70,7 +71,6 @@
     "oxfmt": "0.71.0",
     "react-dom": "^19.2.7",
     "sharp": "^0.35.4",
-    "ts-essentials": "^9.4.1",
     "typescript": "7.0.2"
   },
   "peerDependencies": {

@@ -26,10 +26,15 @@ export const Link = React.forwardRef(({ href, openInNewTab = true, internalLinkC
         currentURL = frontendUrl;
     }
     const hrefString = href.toString();
-    const isInternalLink = href &&
-        (hrefString.startsWith(currentURL || "") ||
-            (hrefString.startsWith("/") && !hrefString.startsWith("/api/")));
-    if (isAnchorLink(hrefString, currentURL)) {
+    const absolute = URL.canParse(hrefString) ? new URL(hrefString) : undefined;
+    const isInternalLink = (absolute &&
+        currentURL &&
+        URL.canParse(currentURL) &&
+        absolute.origin === new URL(currentURL).origin) ||
+        (hrefString.startsWith("/") &&
+            !hrefString.startsWith("//") &&
+            !hrefString.startsWith("/api/"));
+    if (hrefString.startsWith("?") || isAnchorLink(hrefString, currentURL)) {
         return React.createElement("a", { ref, href: hrefString, ...props }, children);
     }
     if (isInternalLink) {

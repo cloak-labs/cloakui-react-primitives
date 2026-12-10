@@ -71,12 +71,17 @@ export const Link = React.forwardRef<HTMLAnchorElement, LinkProps>(
 
     const hrefString = href.toString();
 
+    const absolute = URL.canParse(hrefString) ? new URL(hrefString) : undefined;
     const isInternalLink =
-      href &&
-      (hrefString.startsWith(currentURL || "") ||
-        (hrefString.startsWith("/") && !hrefString.startsWith("/api/")));
+      (absolute &&
+        currentURL &&
+        URL.canParse(currentURL) &&
+        absolute.origin === new URL(currentURL).origin) ||
+      (hrefString.startsWith("/") &&
+        !hrefString.startsWith("//") &&
+        !hrefString.startsWith("/api/"));
 
-    if (isAnchorLink(hrefString, currentURL)) {
+    if (hrefString.startsWith("?") || isAnchorLink(hrefString, currentURL)) {
       return React.createElement(
         "a",
         { ref, href: hrefString, ...props },
